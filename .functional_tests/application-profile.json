@@ -1,0 +1,67 @@
+{
+  "applicationType": "LEGACY_ENTERPRISE_APPLICATION",
+  "frameworkSignals": {
+    "springBoot": false,
+    "restController": false,
+    "mvcController": false,
+    "uiFramework": "JSF",
+    "hasUi": true,
+    "legacyEnterprise": true,
+    "jakartaEE": true,
+    "openApiSpec": null,
+    "springBootPackage": ""
+  },
+  "recommendedFunctionalTools": [
+    "PLAYWRIGHT",
+    "SELENIUM"
+  ],
+  "endpoints": [
+    {
+      "method": "GET",
+      "path": "/*.xhtml",
+      "source_file": "web.xml",
+      "controller": "FacesServlet",
+      "route_type": "servlet"
+    },
+    {
+      "method": "POST",
+      "path": "/*.xhtml",
+      "source_file": "web.xml",
+      "controller": "FacesServlet",
+      "route_type": "servlet"
+    }
+  ],
+  "uiRoutes": [
+    {
+      "route": "/contact.xhtml",
+      "source_file": "contact.xhtml",
+      "page_type": "html"
+    },
+    {
+      "route": "/home.xhtml",
+      "source_file": "home.xhtml",
+      "page_type": "html"
+    },
+    {
+      "route": "/products.xhtml",
+      "source_file": "products.xhtml",
+      "page_type": "html"
+    },
+    {
+      "route": "/profile.xhtml",
+      "source_file": "profile.xhtml",
+      "page_type": "html"
+    },
+    {
+      "route": "/welcome.xhtml",
+      "source_file": "welcome.xhtml",
+      "page_type": "html"
+    }
+  ],
+  "runtime": {
+    "requiresServerStartup": true,
+    "defaultPort": 8080,
+    "allocatedPort": 54690,
+    "baseUrl": "http://127.0.0.1:54690"
+  }
+}
